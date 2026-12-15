@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DAY 6 TASK</title>
+</head>
+<body>
+    <form action="https://httpbin.org/post" method="post">
+        <fieldset>
+            <legend>Student Details</legend>
+
+            <p>
+                <label for="fullname">Full Name:</label>
+                <input type="text" id="fullname" name="fullname" required placeholder="John Doe" pattern="[A-Za-z\s]+" title="Please enter a valid name">
+            </p>
+
+            <p>
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required placeholder="john.doe@example.com">
+            </p>
+
+            <p>
+                <label for="phone">Phone:</label>
+                <input type="tel" id="phone" name="phone" required pattern="[0-9]{11}" title="Please enter a valid 11-digit phone number" placeholder="09012345678">
+            </p>
+
+            <p>
+                <label for="password"> Password: </label>
+                <input type="password" id="password" name="password" required placeholder="**************" maxlength="20" pattern="^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$!%*?&])[A-Za-z\d@$!%*?&]{8,}$" 
+                title="Password must be at least 8 characters long with 20 characters maximum and include at least one uppercase letter, one lowercase letter, one number, and one special character">
+            </p>
+
+            <p>
+                <label for="DOB"> Data Of Birth:</label>
+                <input type="date" id="DOB" name="DOB" required>
+            </p>
+
+            <p>
+                <label for="gender">Gender: </label>
+                <input type="radio" id="gender" name="gender" value="male" required>Male
+                <input type="radio" id="gender" name="gender" value="female" required>Female
+            </p>
+
+            <p>
+                <label for="checkbox">Interests Area: </label>
+                <input type="checkbox" id="checkbox" name="interests" value="python">Python
+                <input type="checkbox" id="checkbox" name="interests" value="javascript">JavaScript
+                <input type="checkbox" id="checkbox" name="interests" value="C++">C++
+                <input type="checkbox" id="checkbox" name="interests" value="HTML">HTML
+                <input type="checkbox" id="checkbox" name="interests" value="CSS">CSS
+            </p>
+
+            <p>
+                <label for="Course">Course: </label>
+                <select name="courses" id="" required>
+                    <option value="">Select a course</option>
+                    <option value="Hyper Text Markup Language">Hyper Text Markup Language (HTML)</option>
+                    <option value="Cascading Style Sheets">Cascading Style Sheets (CSS)</option>
+                    <option value="JavaScript">JavaScript (JS)</option>
+                </select>
+            </p>
+
+            <p>
+                <label for="bio">Biography:</label>
+                <textarea id="bio" name="bio" rows="4" cols="50" maxlength="200" placeholder="Tell us about yourself..."></textarea>
+            </p>
+
+            <button type="submit">Submit</button> 
+        </fieldset>
+
+    </form>
+</body>
+</html>
